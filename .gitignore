@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+cache/
+refs/
+docs/
+*.blend1
+# full-size PNG renders stay local, renders/ carries the published JPEGs
+out/renders/
